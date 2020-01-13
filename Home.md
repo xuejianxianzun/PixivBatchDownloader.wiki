@@ -1,10 +1,4 @@
-# [简介](https://github.com/xuejianxianzun/PixivBatchDownloader/wiki/1.-%E7%AE%80%E4%BB%8B)
-
-# [安装](https://github.com/xuejianxianzun/PixivBatchDownloader/wiki/2.-%E5%AE%89%E8%A3%85)
-
-# [使用](https://github.com/xuejianxianzun/PixivBatchDownloader/wiki/3.-%E4%BD%BF%E7%94%A8)
-
-# [帮助](https://github.com/xuejianxianzun/PixivBatchDownloader/wiki/4.-%E5%B8%AE%E5%8A%A9)
+本页面的右侧或者底部有目录。请进入目录查看对应的内容。
 
 ---
 
